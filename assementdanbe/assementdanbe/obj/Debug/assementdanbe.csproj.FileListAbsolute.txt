@@ -1,0 +1,11 @@
+C:\Users\PC\Downloads\assementdanbe\assementdanbe\bin\Debug\assementdanbe.exe.config
+C:\Users\PC\Downloads\assementdanbe\assementdanbe\bin\Debug\assementdanbe.exe
+C:\Users\PC\Downloads\assementdanbe\assementdanbe\bin\Debug\assementdanbe.pdb
+C:\Users\PC\Downloads\assementdanbe\assementdanbe\obj\Debug\assementdanbe.csproj.AssemblyReference.cache
+C:\Users\PC\Downloads\assementdanbe\assementdanbe\obj\Debug\assementdanbe.Form1.resources
+C:\Users\PC\Downloads\assementdanbe\assementdanbe\obj\Debug\assementdanbe.Properties.Resources.resources
+C:\Users\PC\Downloads\assementdanbe\assementdanbe\obj\Debug\assementdanbe.csproj.GenerateResource.cache
+C:\Users\PC\Downloads\assementdanbe\assementdanbe\obj\Debug\assementdanbe.csproj.CoreCompileInputs.cache
+C:\Users\PC\Downloads\assementdanbe\assementdanbe\obj\Debug\assementdanbe.exe
+C:\Users\PC\Downloads\assementdanbe\assementdanbe\obj\Debug\assementdanbe.pdb
+C:\Users\PC\Downloads\assementdanbe\assementdanbe\obj\Debug\assementdanbe.exe.config
