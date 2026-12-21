@@ -1,0 +1,61 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\PC\\Downloads\\sql coomnd object\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BF013D3F-F825-4AF4-A961-3DFCF37D87CD}|sql coomnd object\\sql coomnd object.csproj|c:\\users\\pc\\downloads\\sql coomnd object\\sql coomnd object\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF013D3F-F825-4AF4-A961-3DFCF37D87CD}|sql coomnd object\\sql coomnd object.csproj|solutionrelative:sql coomnd object\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF013D3F-F825-4AF4-A961-3DFCF37D87CD}|sql coomnd object\\sql coomnd object.csproj|c:\\users\\pc\\downloads\\sql coomnd object\\sql coomnd object\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{BF013D3F-F825-4AF4-A961-3DFCF37D87CD}|sql coomnd object\\sql coomnd object.csproj|solutionrelative:sql coomnd object\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Downloads\\sql coomnd object\\sql coomnd object\\Form1.cs",
+              "RelativeDocumentMoniker": "sql coomnd object\\Form1.cs",
+              "ToolTip": "C:\\Users\\PC\\Downloads\\sql coomnd object\\sql coomnd object\\Form1.cs*",
+              "RelativeToolTip": "sql coomnd object\\Form1.cs*",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAswFgAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-21T17:24:11.466Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\PC\\Downloads\\sql coomnd object\\sql coomnd object\\Form1.cs",
+              "RelativeDocumentMoniker": "sql coomnd object\\Form1.cs",
+              "ToolTip": "C:\\Users\\PC\\Downloads\\sql coomnd object\\sql coomnd object\\Form1.cs [Design]*",
+              "RelativeToolTip": "sql coomnd object\\Form1.cs [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-21T17:08:59.949Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+C:\Users\PC\Downloads\sql coomnd object\sql coomnd object\bin\Debug\sql coomnd object.exe.config
+C:\Users\PC\Downloads\sql coomnd object\sql coomnd object\bin\Debug\sql coomnd object.exe
+C:\Users\PC\Downloads\sql coomnd object\sql coomnd object\bin\Debug\sql coomnd object.pdb
+C:\Users\PC\Downloads\sql coomnd object\sql coomnd object\obj\Debug\sql coomnd object.csproj.AssemblyReference.cache
+C:\Users\PC\Downloads\sql coomnd object\sql coomnd object\obj\Debug\sql_coomnd_object.Form1.resources
+C:\Users\PC\Downloads\sql coomnd object\sql coomnd object\obj\Debug\sql_coomnd_object.Properties.Resources.resources
+C:\Users\PC\Downloads\sql coomnd object\sql coomnd object\obj\Debug\sql coomnd object.csproj.GenerateResource.cache
+C:\Users\PC\Downloads\sql coomnd object\sql coomnd object\obj\Debug\sql coomnd object.csproj.CoreCompileInputs.cache
+C:\Users\PC\Downloads\sql coomnd object\sql coomnd object\obj\Debug\sql coomnd object.exe
+C:\Users\PC\Downloads\sql coomnd object\sql coomnd object\obj\Debug\sql coomnd object.pdb
+C:\Users\PC\Downloads\sql coomnd object\sql coomnd object\obj\Debug\sql coomnd object.exe.config
