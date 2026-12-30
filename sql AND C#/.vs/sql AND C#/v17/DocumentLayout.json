@@ -1,0 +1,61 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\PC\\Downloads\\sql AND C#\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FCF392DB-1764-4237-87B6-22E58191417A}|sql AND C#\\sql AND C#.csproj|c:\\users\\pc\\downloads\\sql and c#\\sql and c#\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FCF392DB-1764-4237-87B6-22E58191417A}|sql AND C#\\sql AND C#.csproj|solutionrelative:sql and c#\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FCF392DB-1764-4237-87B6-22E58191417A}|sql AND C#\\sql AND C#.csproj|C:\\Users\\PC\\Downloads\\sql AND C#\\sql and c#\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FCF392DB-1764-4237-87B6-22E58191417A}|sql AND C#\\sql AND C#.csproj|solutionrelative:sql and c#\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Downloads\\sql AND C#\\sql AND C#\\Form1.cs",
+              "RelativeDocumentMoniker": "sql AND C#\\Form1.cs",
+              "ToolTip": "C:\\Users\\PC\\Downloads\\sql AND C#\\sql AND C#\\Form1.cs",
+              "RelativeToolTip": "sql AND C#\\Form1.cs",
+              "ViewState": "AgIAAJEAAAAAAAAAAAAkwKEAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T11:28:24.277Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\PC\\Downloads\\sql AND C#\\sql AND C#\\Form1.cs",
+              "RelativeDocumentMoniker": "sql AND C#\\Form1.cs",
+              "ToolTip": "C:\\Users\\PC\\Downloads\\sql AND C#\\sql AND C#\\Form1.cs [Design]",
+              "RelativeToolTip": "sql AND C#\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T09:57:10.971Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
